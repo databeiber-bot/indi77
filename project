@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AstraSignals Landing Page</title>
+<style>
+  body { margin: 0; font-family: Arial, sans-serif; background: #0f0f0f; color: #fff; }
+  a { color: inherit; text-decoration: none; }
+  header { position: sticky; top: 0; background: rgba(15,15,15,0.9); padding: 1rem; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,255,255,0.1); }
+  nav a { margin-left: 1rem; padding: 0.5rem 1rem; border-radius: 1rem; transition: background 0.2s; }
+  nav a:hover { background: #fff; color: #000; }
+  .hero { padding: 4rem 2rem; display: flex; flex-wrap: wrap; gap: 2rem; align-items: center; max-width: 1200px; margin: auto; }
+  .hero-text { flex: 1; min-width: 300px; }
+  .hero h1 { font-size: 2rem; line-height: 1.2; margin: 1rem 0; }
+  .hero h1 span { background: linear-gradient(90deg, #0ff, #0f0); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .hero-buttons a { display: inline-block; margin-right: 1rem; padding: 0.75rem 1.5rem; border-radius: 2rem; font-weight: bold; }
+  .hero-buttons .primary { background: #fff; color: #000; }
+  .hero-buttons .secondary { border: 1px solid rgba(255,255,255,0.5); }
+  section { padding: 4rem 2rem; max-width: 1200px; margin: auto; }
+  h2 { font-size: 1.75rem; margin-bottom: 1rem; }
+  .grid { display: grid; gap: 1.5rem; }
+  .features { grid-template-columns: repeat(auto-fit,minmax(250px,1fr)); }
+  .feature-card { padding: 1.5rem; border: 1px solid rgba(255,255,255,0.1); border-radius: 1rem; transition: background 0.2s; }
+  .feature-card:hover { background: rgba(255,255,255,0.05); }
+  .feature-card h3 { margin-top: 0.5rem; font-size: 1.1rem; }
+  .feature-card p { margin-top: 0.5rem; font-size: 0.9rem; color: rgba(255,255,255,0.7); }
+  footer { padding: 2rem; text-align: center; font-size: 0.8rem; color: rgba(255,255,255,0.6); border-top: 1px solid rgba(255,255,255,0.1); }
+</style>
+</head>
+<body>
+
+<header>
+  <div><strong>AstraSignals</strong></div>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#how">How it works</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#faq">FAQ</a>
+    <a href="#pricing" style="background:#fff;color:#000;border-radius:1rem;padding:0.5rem 1rem;">Get Access</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <p style="font-size:0.8rem;">Live on TradingView · Invite‑Only Script</p>
+    <h1>Trade with clarity: <span>AI‑assisted</span> signals, clean visuals, and smart alerts.</h1>
+    <p>Turn noise into structure. AstraSignals highlights high‑probability zones, trend shifts, and risk in real time — across Forex, Crypto, and Indices.</p>
+    <div class="hero-buttons">
+      <a href="#pricing" class="primary">Get Access</a>
+      <a href="#how" class="secondary">See How It Works</a>
+    </div>
+  </div>
+  <div style="flex:1; min-width:300px; background:#222; border-radius:1rem; height:300px; display:flex;align-items:center;justify-content:center;">Chart Preview</div>
+</section>
+
+<section id="features">
+  <h2>Everything you need to trade with confidence</h2>
+  <p>From fast entries to risk guidance — all inside a clean TradingView overlay.</p>
+  <div class="grid features">
+    <div class="feature-card">
+      <strong>Non‑Repainting Signals</strong>
+      <p>Engineered to minimize repainting and alert you in real time with clear entries/exits.</p>
+    </div>
+    <div class="feature-card">
+      <strong>Adaptive Trend Engine</strong>
+      <p>Combines momentum, volatility and structure to adapt across markets & timeframes.</p>
+    </div>
+    <div class="feature-card">
+      <strong>Smart Alerts</strong>
+      <p>Push, email, and webhooks compatible via TradingView alerts for hands‑off monitoring.</p>
+    </div>
+    <div class="feature-card">
+      <strong>Multi‑Market Coverage</strong>
+      <p>Forex, crypto, indices, commodities — works on M1 to 1D, scalps to swings.</p>
+    </div>
+    <div class="feature-card">
+      <strong>Clean Visuals</strong>
+      <p>Candle coloring, zones, dashboards, and labels to simplify decision‑making.</p>
+    </div>
+    <div class="feature-card">
+      <strong>Beginner‑Friendly</strong>
+      <p>Templates, quick‑start videos, and one‑pager rules get you live in minutes.</p>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <h2>How it works</h2>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr));">
+    <div class="feature-card">
+      <strong>Step 01: Choose a plan</strong>
+      <p>Pick Starter, Pro, or Lifetime. You’ll receive a billing portal and onboarding email.</p>
+    </div>
+    <div class="feature-card">
+      <strong>Step 02: Share your TradingView username</strong>
+      <p>We send an invite for instant access to the indicator (invite‑only script).</p>
+    </div>
+    <div class="feature-card">
+      <strong>Step 03: Load the template & set alerts</strong>
+      <p>Add the indicator to your chart, select a preset, and enable push/email/webhook alerts.</p>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <h2>Simple pricing</h2>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(250px,1fr));">
+    <div class="feature-card">
+      <strong>Starter</strong>
+      <p>₹99 for 30 days, then ₹2,999 / month</p>
+      <ul>
+        <li>Full indicator access</li>
+        <li>1 TradingView username</li>
+        <li>Email support</li>
+        <li>Quick‑start video</li>
+      </ul>
+      <a href="#checkout" class="primary">Start Trial</a>
+    </div>
+    <div class="feature-card">
+      <strong>Pro</strong>
+      <p>₹4,999 / month or ₹49,999 / year</p>
+      <ul>
+        <li>All Starter features</li>
+        <li>2 TradingView usernames</li>
+        <li>Discord community + watchlists</li>
+        <li>Webhook & strategy templates</li>
+      </ul>
+      <a href="#checkout" class="primary">Go Pro</a>
+    </div>
+    <div class="feature-card">
+      <strong>Lifetime</strong>
+      <p>₹49,999 one‑time, limited seats</p>
+      <ul>
+        <li>All Pro features</li>
+        <li>Priority support</li>
+        <li>All future updates</li>
+        <li>Early access to new tools</li>
+      </ul>
+      <a href="#checkout" class="primary">Get Lifetime</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  AstraSignals © 2025 · Terms · Privacy · Refund Policy · Contact: support@astrasignals.com
+</footer>
+
+</body>
+</html>
